@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%" style="background-color: #0f172a; font-family: system-ui, -apple-system, sans-serif;">
+  <defs>
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+
+    <!-- Gradients -->
+    <linearGradient id="grad-start" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+
+    <linearGradient id="grad-action" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+
+    <linearGradient id="grad-setup" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+
+    <linearGradient id="grad-class" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+
+    <linearGradient id="grad-attendance" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+
+    <linearGradient id="grad-materials" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#be185d"/>
+    </linearGradient>
+
+    <linearGradient id="grad-homework" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+
+    <linearGradient id="grad-quiz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+
+    <!-- Markers for arrows -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Title & Background Header -->
+  <g transform="translate(40, 40)">
+    <text x="0" y="0" fill="#f8fafc" font-size="22" font-weight="800" letter-spacing="-0.025em">LearnSphere</text>
+    <text x="0" y="24" fill="#94a3b8" font-size="14" font-weight="500">Faculty Activities &amp; Features Workflow</text>
+  </g>
+
+  <!-- Flow Lines / Connections -->
+  <g fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round">
+    <!-- Start -> Dashboard Action -->
+    <path d="M 500 110 L 500 140" marker-end="url(#arrow)"/>
+
+    <!-- Dashboard Action -> Create Class (Left) -->
+    <path d="M 400 180 L 330 180" marker-end="url(#arrow)"/>
+
+    <!-- Dashboard Action -> Open Class Detail (Right) -->
+    <path d="M 600 180 L 670 180" marker-end="url(#arrow)"/>
+
+    <!-- Open Class Detail Bottom to Distribution Bar -->
+    <path d="M 760 205 L 760 240 L 150 240 L 150 310" marker-end="url(#arrow)"/>
+    <!-- Other connections from Distribution Bar -->
+    <path d="M 400 240 L 400 310" marker-end="url(#arrow)"/>
+    <path d="M 650 240 L 650 295" marker-end="url(#arrow)"/>
+    <path d="M 900 240 L 900 295" marker-end="url(#arrow)"/>
+
+    <!-- Homework Branching -->
+    <path d="M 650 385 L 650 420 L 550 420 L 550 470" marker-end="url(#arrow)"/>
+    <path d="M 650 420 L 750 420 L 750 470" marker-end="url(#arrow)"/>
+
+    <!-- Quiz Branching -->
+    <path d="M 900 385 L 900 420 L 860 420 L 860 470" marker-end="url(#arrow)"/>
+    <path d="M 900 420 L 1060 420 L 1060 470" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Labels on Flow Lines -->
+  <g font-size="11" font-weight="700" text-anchor="middle">
+    <rect x="340" y="168" width="50" height="20" rx="4" fill="#1e293b"/>
+    <text x="365" y="182" fill="#c084fc">CREATE</text>
+
+    <rect x="610" y="168" width="50" height="20" rx="4" fill="#1e293b"/>
+    <text x="635" y="182" fill="#3b82f6">SELECT</text>
+
+    <text x="150" y="230" fill="#94a3b8" font-size="10">Attendance</text>
+    <text x="400" y="230" fill="#94a3b8" font-size="10">Materials</text>
+    <text x="650" y="230" fill="#94a3b8" font-size="10">Homeworks</text>
+    <text x="900" y="230" fill="#94a3b8" font-size="10">Quizzes</text>
+
+    <!-- HW Sub-labels -->
+    <rect x="525" y="428" width="50" height="16" rx="3" fill="#1e293b"/>
+    <text x="550" y="440" fill="#06b6d4" font-size="9">CREATE</text>
+    <rect x="725" y="428" width="50" height="16" rx="3" fill="#1e293b"/>
+    <text x="750" y="440" fill="#06b6d4" font-size="9">GRADE</text>
+
+    <!-- Quiz Sub-labels -->
+    <rect x="835" y="428" width="50" height="16" rx="3" fill="#1e293b"/>
+    <text x="860" y="440" fill="#10b981" font-size="9">CREATE</text>
+    <rect x="1035" y="428" width="50" height="16" rx="3" fill="#1e293b"/>
+    <text x="1060" y="440" fill="#10b981" font-size="9">GRADE</text>
+  </g>
+
+  <!-- Nodes / Shapes -->
+
+  <!-- Faculty Dashboard Start -->
+  <g transform="translate(500, 80)" filter="url(#shadow)">
+    <ellipse cx="0" cy="0" rx="90" ry="30" fill="url(#grad-start)"/>
+    <text x="0" y="5" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Faculty Dashboard</text>
+  </g>
+
+  <!-- Action Rhombus -->
+  <g transform="translate(500, 180)" filter="url(#shadow)">
+    <polygon points="0,-40 100,0 0,40 -100,0" fill="url(#grad-action)"/>
+    <text x="0" y="5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">What Action?</text>
+  </g>
+
+  <!-- Create Classroom (Dialog/Page) -->
+  <g transform="translate(240, 180)" filter="url(#shadow)">
+    <rect x="-90" y="-25" width="180" height="50" rx="10" fill="url(#grad-setup)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Create Classroom</text>
+    <text x="0" y="12" fill="#f3e8ff" font-size="10" font-weight="500" text-anchor="middle">Dialog &amp; Form Page</text>
+  </g>
+
+  <!-- Open Class Detail Page -->
+  <g transform="translate(760, 180)" filter="url(#shadow)">
+    <rect x="-90" y="-25" width="180" height="50" rx="10" fill="url(#grad-class)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Open Class Detail</text>
+    <text x="0" y="12" fill="#dbeafe" font-size="10" font-weight="500" text-anchor="middle">Classroom Hub Screen</text>
+  </g>
+
+  <!-- Attendance -->
+  <g transform="translate(150, 345)" filter="url(#shadow)">
+    <rect x="-90" y="-25" width="180" height="50" rx="10" fill="url(#grad-attendance)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Attendance Page</text>
+    <text x="0" y="12" fill="#ffedd5" font-size="10" font-weight="500" text-anchor="middle">Track &amp; Mark Student Presence</text>
+  </g>
+
+  <!-- Materials -->
+  <g transform="translate(400, 345)" filter="url(#shadow)">
+    <rect x="-90" y="-25" width="180" height="50" rx="10" fill="url(#grad-materials)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Manage Materials</text>
+    <text x="0" y="12" fill="#fce7f3" font-size="10" font-weight="500" text-anchor="middle">Upload &amp; View Lecture Files</text>
+  </g>
+
+  <!-- Homework Choice -->
+  <g transform="translate(650, 345)" filter="url(#shadow)">
+    <polygon points="0,-40 90,0 0,40 -90,0" fill="url(#grad-homework)"/>
+    <text x="0" y="5" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Homeworks</text>
+  </g>
+
+  <!-- Create Homework -->
+  <g transform="translate(550, 495)" filter="url(#shadow)">
+    <rect x="-80" y="-25" width="160" height="50" rx="10" fill="url(#grad-homework)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Create Homework</text>
+    <text x="0" y="12" fill="#ecfeff" font-size="9" font-weight="500" text-anchor="middle">Add Details &amp; Attachments</text>
+  </g>
+
+  <!-- Review Homework Submissions -->
+  <g transform="translate(750, 495)" filter="url(#shadow)">
+    <rect x="-80" y="-25" width="160" height="50" rx="10" fill="url(#grad-homework)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Homework Submissions</text>
+    <text x="0" y="12" fill="#ecfeff" font-size="9" font-weight="500" text-anchor="middle">View &amp; Grade Work</text>
+  </g>
+
+  <!-- Quiz Choice -->
+  <g transform="translate(900, 345)" filter="url(#shadow)">
+    <polygon points="0,-40 90,0 0,40 -90,0" fill="url(#grad-quiz)"/>
+    <text x="0" y="5" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Quizzes</text>
+  </g>
+
+  <!-- Create Quiz -->
+  <g transform="translate(860, 495)" filter="url(#shadow)">
+    <rect x="-80" y="-25" width="160" height="50" rx="10" fill="url(#grad-quiz)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Quiz Builder Page</text>
+    <text x="0" y="12" fill="#e6fffa" font-size="9" font-weight="500" text-anchor="middle">Draft Questions &amp; Answers</text>
+  </g>
+
+  <!-- Review Quiz Submissions -->
+  <g transform="translate(1060, 495)" filter="url(#shadow)">
+    <rect x="-80" y="-25" width="160" height="50" rx="10" fill="url(#grad-quiz)"/>
+    <text x="0" y="-3" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Quiz Submissions</text>
+    <text x="0" y="12" fill="#e6fffa" font-size="9" font-weight="500" text-anchor="middle">Review Answers &amp; Scores</text>
+  </g>
+</svg>

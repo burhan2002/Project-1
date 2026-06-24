@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="100%" height="100%" style="background-color: #0f172a; font-family: system-ui, -apple-system, sans-serif;">
+  <defs>
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+
+    <!-- Gradients -->
+    <linearGradient id="grad-uc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+
+    <linearGradient id="grad-faculty" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+
+    <linearGradient id="grad-student" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title & Background Header -->
+  <g transform="translate(40, 40)">
+    <text x="0" y="0" fill="#f8fafc" font-size="22" font-weight="800" letter-spacing="-0.025em">LearnSphere</text>
+    <text x="0" y="24" fill="#94a3b8" font-size="14" font-weight="500">System Use Case Diagram</text>
+  </g>
+
+  <!-- Associations (Lines connecting Actors to Use Cases) -->
+  <g stroke="#475569" stroke-width="1.5" stroke-linecap="round" opacity="0.8">
+    <!-- Faculty -> UCs -->
+    <line x1="120" y1="300" x2="320" y2="145"/>
+    <line x1="120" y1="300" x2="320" y2="210"/>
+    <line x1="120" y1="300" x2="320" y2="275"/>
+    <line x1="120" y1="300" x2="320" y2="340"/>
+    <line x1="120" y1="300" x2="320" y2="405"/>
+    <line x1="120" y1="300" x2="320" y2="535"/>
+
+    <!-- Student -> UCs -->
+    <line x1="780" y1="300" x2="580" y2="210"/>
+    <line x1="780" y1="300" x2="580" y2="275"/>
+    <line x1="780" y1="300" x2="580" y2="340"/>
+    <line x1="780" y1="300" x2="580" y2="405"/>
+    <line x1="780" y1="300" x2="580" y2="470"/>
+    <line x1="780" y1="300" x2="580" y2="535"/>
+  </g>
+
+  <!-- System Boundary Box -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="90" width="420" height="520" rx="16" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+    <text x="450" y="118" fill="#94a3b8" font-size="12" font-weight="700" letter-spacing="0.1em" text-anchor="middle">LEARNSPHERE SYSTEM BOUNDARY</text>
+  </g>
+
+  <!-- Use Case Bubbles -->
+  <g filter="url(#shadow)">
+    <!-- UC1 -->
+    <ellipse cx="450" cy="145" rx="130" ry="24" fill="url(#grad-uc)"/>
+    <text x="450" y="149" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Manage Classrooms</text>
+
+    <!-- UC2 -->
+    <ellipse cx="450" cy="210" rx="130" ry="24" fill="url(#grad-uc)"/>
+    <text x="450" y="214" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Track / View Attendance</text>
+
+    <!-- UC3 -->
+    <ellipse cx="450" cy="275" rx="130" ry="24" fill="url(#grad-uc)"/>
+    <text x="450" y="279" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Upload / Access Materials</text>
+
+    <!-- UC4 -->
+    <ellipse cx="450" cy="340" rx="130" ry="24" fill="url(#grad-uc)"/>
+    <text x="450" y="344" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Create / Submit Homeworks</text>
+
+    <!-- UC5 -->
+    <ellipse cx="450" cy="405" rx="130" ry="24" fill="url(#grad-uc)"/>
+    <text x="450" y="409" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Create / Take Quizzes</text>
+
+    <!-- UC6 -->
+    <ellipse cx="450" cy="470" rx="130" ry="24" fill="url(#grad-uc)"/>
+    <text x="450" y="474" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Interact with AI Tutor</text>
+
+    <!-- UC7 -->
+    <ellipse cx="450" cy="535" rx="130" ry="24" fill="url(#grad-uc)"/>
+    <text x="450" y="539" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Manage User Account</text>
+  </g>
+
+  <!-- Actor: Faculty Member -->
+  <g transform="translate(100, 300)" filter="url(#shadow)">
+    <!-- Actor Body -->
+    <circle cx="0" cy="-40" r="14" fill="url(#grad-faculty)"/>
+    <line x1="0" y1="-26" x2="0" y2="10" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-20" y1="-12" x2="20" y2="-12" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="10" x2="-15" y2="38" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="10" x2="15" y2="38" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+    <!-- Label -->
+    <text x="0" y="55" fill="#f8fafc" font-size="12" font-weight="700" text-anchor="middle">Faculty Member</text>
+  </g>
+
+  <!-- Actor: Student -->
+  <g transform="translate(800, 300)" filter="url(#shadow)">
+    <!-- Actor Body -->
+    <circle cx="0" cy="-40" r="14" fill="url(#grad-student)"/>
+    <line x1="0" y1="-26" x2="0" y2="10" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-20" y1="-12" x2="20" y2="-12" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="10" x2="-15" y2="38" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="10" x2="15" y2="38" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+    <!-- Label -->
+    <text x="0" y="55" fill="#f8fafc" font-size="12" font-weight="700" text-anchor="middle">Student</text>
+  </g>
+</svg>
